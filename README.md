@@ -47,6 +47,7 @@ The endpoint is OpenAI-compatible unless the row says otherwise.
 
 | Provider | Base URL | Tier | Get key |
 | --- | --- | --- | --- |
+| CentAI | https://api.cent-ai.dev/v1 | One-time free signup credit: $0.10 (up to $1 for first 100 accounts) | [→](https://cent-ai.dev/r/2J35XQ) |
 | BlazeAPI | https://api.blazeapi.org/paid/v1 | Free, 200K tokens/day | [→](https://blazeapi.org/signup?ref=LJQHGRYA) |
 | BeatAPI | https://api.beatapi.io/v1 | Free, 1 req/min | [→](https://beatapi.io/sign-up?aff=9c5L) |
 | BazaarLink | https://bazaarlink.ai/api/v1 | Free, 10 RPM 50/day | [→](https://bazaarlink.ai/r/IU6VUcC-u4YxlzWL) |
