@@ -47,6 +47,7 @@ The endpoint is OpenAI-compatible unless the row says otherwise.
 
 | Provider | Base URL | Tier | Get key |
 | --- | --- | --- | --- |
+| Novita AI | https://api.novita.ai/openai/v1 | Free, credit-based; 60 RPM | [→](https://novita.ai/?ref=zgvjodl&utm_source=affiliate) |
 | GonkaBroker | https://proxy.gonkabroker.com/v1 | Free, 1M/month ~6 RPM | [→](https://gonkabroker.com/?ref=95VCQSUJ) |
 | Free AI | https://api.free.ai | Free account: 30K tokens/day | [→](https://free.ai/?ref=mxyXf59AY6I) |
 | CentAI | https://api.cent-ai.dev/v1 | One-time free signup credit: $0.10 (up to $1 for first 100 accounts) | [→](https://cent-ai.dev/r/2J35XQ) |
