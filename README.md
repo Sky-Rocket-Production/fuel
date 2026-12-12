@@ -47,6 +47,7 @@ The endpoint is OpenAI-compatible unless the row says otherwise.
 
 | Provider | Base URL | Tier | Get key |
 | --- | --- | --- | --- |
+| Plugsky | https://plugsky.com/v1 | Free, 500 req/day | [→](https://plugsky.com/?ref=PLEED6D75C) |
 | Novita AI | https://api.novita.ai/openai/v1 | Free, credit-based; 60 RPM | [→](https://novita.ai/?ref=zgvjodl&utm_source=affiliate) |
 | GonkaBroker | https://proxy.gonkabroker.com/v1 | Free, 1M/month ~6 RPM | [→](https://gonkabroker.com/?ref=95VCQSUJ) |
 | Free AI | https://api.free.ai | Free account: 30K tokens/day | [→](https://free.ai/?ref=mxyXf59AY6I) |
