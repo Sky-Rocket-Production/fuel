@@ -47,6 +47,7 @@ The endpoint is OpenAI-compatible unless the row says otherwise.
 
 | Provider | Base URL | Tier | Get key |
 | --- | --- | --- | --- |
+| BazaarLink | https://bazaarlink.ai/api/v1 | Free, 10 RPM 50/day | [→](https://bazaarlink.ai/r/IU6VUcC-u4YxlzWL) |
 | B.AI | https://api.b.ai/v1 | Free, 1M tokens promo | [→](https://chat.b.ai/chat?invite_code=47GVHF) |
 | Api.Airforce | https://api.airforce/v1 | Free, 1 RPM 1K/day | [→](https://api.airforce/signup?ref=fPP4J9oJjnjJJyBM) |
 | Agnes AI | https://apihub.agnes-ai.com/v1 | Free models; rate limits apply | [→](https://app.agnes-ai.com/referral/BPIX9M) |
