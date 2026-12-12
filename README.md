@@ -47,6 +47,7 @@ The endpoint is OpenAI-compatible unless the row says otherwise.
 
 | Provider | Base URL | Tier | Get key |
 | --- | --- | --- | --- |
+| B.AI | https://api.b.ai/v1 | Free, 1M tokens promo | [→](https://chat.b.ai/chat?invite_code=47GVHF) |
 | Api.Airforce | https://api.airforce/v1 | Free, 1 RPM 1K/day | [→](https://api.airforce/signup?ref=fPP4J9oJjnjJJyBM) |
 | Agnes AI | https://apihub.agnes-ai.com/v1 | Free models; rate limits apply | [→](https://app.agnes-ai.com/referral/BPIX9M) |
 | MegaNova AI | https://api.meganova.ai/v1 | Free, 550 messages/day; higher quota after $1 deposit | [→](https://console.meganova.ai/register?referral=03a298b0) |
