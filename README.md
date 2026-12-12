@@ -47,6 +47,7 @@ The endpoint is OpenAI-compatible unless the row says otherwise.
 
 | Provider | Base URL | Tier | Get key |
 | --- | --- | --- | --- |
+| CodexFosta | https://codex.fosta.app/v1 | Free daily spins; at least 4/day, reset daily | [→](https://t.me/mmo_api_codex_bot?start=ref5559704154) |
 | BansosGratis | https://bansos.gratis/v1 | Free, 500M tokens/week; 20 RPM | [→](https://t.me/bansosgratis_bot?start=ref_5559704154) |
 
 ## Sources
