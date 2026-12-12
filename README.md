@@ -47,6 +47,7 @@ The endpoint is OpenAI-compatible unless the row says otherwise.
 
 | Provider | Base URL | Tier | Get key |
 | --- | --- | --- | --- |
+| MegaNova AI | https://api.meganova.ai/v1 | Free, 550 messages/day; higher quota after $1 deposit | [→](https://console.meganova.ai/register?referral=03a298b0) |
 | Alibaba Model Studio | https://dashscope-intl.aliyuncs.com/compatible-mode/v1 | Free, ~1M tokens/model for 90 days | [→](https://www.alibabacloud.com/campaign/benefits?referral_code=A92W2U) |
 | CodexFosta | https://codex.fosta.app/v1 | Free daily spins; at least 4/day, reset daily | [→](https://t.me/mmo_api_codex_bot?start=ref5559704154) |
 | BansosGratis | https://bansos.gratis/v1 | Free, 500M tokens/week; 20 RPM | [→](https://t.me/bansosgratis_bot?start=ref_5559704154) |
