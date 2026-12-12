@@ -47,6 +47,7 @@ The endpoint is OpenAI-compatible unless the row says otherwise.
 
 | Provider | Base URL | Tier | Get key |
 | --- | --- | --- | --- |
+| BansosGratis | https://bansos.gratis/v1 | Free, 500M tokens/week; 20 RPM | [→](https://t.me/bansosgratis_bot?start=ref_5559704154) |
 
 ## Sources
 
