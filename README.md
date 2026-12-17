@@ -61,6 +61,7 @@ OpenAI-compatible endpoint, and
 
 | Provider | Base URL | Tier | Get key |
 | --- | --- | --- | --- |
+| FreeModel | https://freemodel.in/v1 | Free plan: 1M tokens/month, 30 req/min after Telegram verification | [→](https://freemodel.in/register?ref=FM-4CC7A0) |
 | FreeTTS | https://freetts.org/api | Free tier: 10K credits | [→](https://freetts.org/?via=tpc-pascal) |
 | MalibuTech | https://api.malibu.tech/v1 | Free; 1M free tokens/day on Apple Silicon models | [→](https://malibu.tech/?ref=mb0d436a9a) |
 | OrcaRouter | https://api.orcarouter.ai/v1 | Free tier: 0% markup tier | [→](https://www.orcarouter.ai/ref/ref_4b656ff61524cdafa12c) |
