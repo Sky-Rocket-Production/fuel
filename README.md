@@ -61,6 +61,7 @@ OpenAI-compatible endpoint, and
 
 | Provider | Base URL | Tier | Get key |
 | --- | --- | --- | --- |
+| WusRouter | https://api.wusrouter.com/v1 | Free tier: free model routes + daily sign-in tokens; unlimited self-hosted models; Telegram verification | [→](https://wusrouter.com/r/ncRyYnU8BZ) |
 | XingChiaPi | https://api.xingchiapi.com | Free tier: $1000 promo community | [→](https://t.me/xingchi66bot?start=inv_5559704154) |
 | xKiro | https://api.xkiro.com/v1 | Free tier: 500K tokens/day | [→](https://xkiro.com/ref/YUXZZYP) |
 
