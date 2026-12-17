@@ -9,6 +9,18 @@ follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+- `scripts/codespaces-connect.sh`, which starts a Codespace, prepares the model,
+  forwards its API port, and stops it on exit.
+- `.devcontainer/devcontainer.json`, which runs the setup on Codespace start and
+  keeps port `11434` private.
+- `scripts/codespaces-session.sh`, which runs one command and then stops the
+  Codespace so active core-hours end even when the terminal is left open.
+- The Codespaces guide now covers model usage, the OpenAI-compatible endpoint and
+  common failures.
+- `scripts/setup-codespaces.sh` and `docs/codespaces-local-model.md` for a standalone
+  GitHub Codespaces local model setup with its own cache outside the repository;
+  defaults to `qwen3.5:4b` on 4-core/16 GB and rejects 13 GB models that exhaust RAM.
+- CI now checks the Codespaces scripts syntax and usage errors.
 - `.github/workflows/ci.yml`, which runs the script tests on every push and pull
   request.
 - A link to the shared organisation rules in the README, as the rules require.

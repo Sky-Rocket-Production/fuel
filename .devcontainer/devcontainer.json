@@ -1,0 +1,10 @@
+{
+  "forwardPorts": [11434],
+  "portsAttributes": {
+    "11434": {
+      "label": "ollama",
+      "visibility": "private"
+    }
+  },
+  "postStartCommand": "bash scripts/setup-codespaces.sh"
+}

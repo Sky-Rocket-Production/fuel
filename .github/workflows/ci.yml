@@ -23,3 +23,18 @@ jobs:
 
       - name: Run the tests
         run: python3 -m unittest scripts/test_table_row.py
+
+      - name: Check the Codespaces setup script
+        run: bash -n scripts/setup-codespaces.sh
+
+      - name: Check the Codespaces session wrapper
+        run: |
+          bash -n scripts/codespaces-session.sh
+          ! bash scripts/codespaces-session.sh
+          ! env -u CODESPACE_NAME bash scripts/codespaces-session.sh true
+
+      - name: Check the Codespaces connect helper
+        run: |
+          bash -n scripts/codespaces-connect.sh
+          bash scripts/test_codespaces_connect.sh
+          python3 -m json.tool .devcontainer/devcontainer.json >/dev/null

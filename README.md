@@ -34,6 +34,20 @@ curl -s "$BASE_URL/models" -H "Authorization: Bearer $API_KEY" | head -c 300
 Any tool that takes `baseURL` + `apiKey` works — only the base URL and key change.
 The endpoint is OpenAI-compatible unless the row says otherwise.
 
+## Local model on GitHub Codespaces
+
+A standalone Codespaces setup for a local LLM lives in
+[`docs/codespaces-local-model.md`](docs/codespaces-local-model.md) and
+[`scripts/setup-codespaces.sh`](scripts/setup-codespaces.sh). It defaults to a
+4-core/16 GB machine with `qwen3.5:4b` (13 GB models are rejected on 16 GB RAM),
+keeps weights outside the repository, and stops at the strongest model that reaches
+10 tokens/second. From a local machine,
+[`scripts/codespaces-connect.sh`](scripts/codespaces-connect.sh) starts the
+Codespace, forwards the API port, and stops it on exit. The guide also covers
+[model usage](docs/codespaces-local-model.md#using-the-model), the forwarded
+OpenAI-compatible endpoint, and
+[troubleshooting](docs/codespaces-local-model.md#troubleshooting).
+
 ## Setup & services in use
 
 <!-- table:setup -->
