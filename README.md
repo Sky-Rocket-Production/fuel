@@ -61,6 +61,7 @@ OpenAI-compatible endpoint, and
 
 | Provider | Base URL | Tier | Get key |
 | --- | --- | --- | --- |
+| BeatAPI | https://api.beatapi.io/v1 | Free, 1 req/min | [→](https://beatapi.io/sign-up?aff=9c5L) |
 | BlazeAPI | https://api.blazeapi.org/paid/v1 | Free, 200K tokens/day | [→](https://blazeapi.org/signup?ref=LJQHGRYA) |
 | CentAI | https://api.cent-ai.dev/v1 | One-time free signup credit: $0.10 (up to $1 for first 100 accounts) | [→](https://cent-ai.dev/r/2J35XQ) |
 | Free AI | https://api.free.ai | Free account: 30K tokens/day | [→](https://free.ai/?ref=mxyXf59AY6I) |
