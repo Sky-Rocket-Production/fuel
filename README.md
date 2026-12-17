@@ -61,6 +61,7 @@ OpenAI-compatible endpoint, and
 
 | Provider | Base URL | Tier | Get key |
 | --- | --- | --- | --- |
+| Novita AI | https://api.novita.ai/openai/v1 | Free, credit-based; 60 RPM | [→](https://novita.ai/?ref=zgvjodl&utm_source=affiliate) |
 | Plugsky | https://plugsky.com/v1 | Free, 500 req/day | [→](https://plugsky.com/?ref=PLEED6D75C) |
 | UnoRouter | https://api.unorouter.com/v1 | Free, 1 RPM per model | [→](https://unorouter.com/register?aff=yosU) |
 | APINex | https://api.apinex.bond/v1 | Free tier: 25M tokens/day | [→](https://apinex.bond/?ref=GKSX2DP6) |
