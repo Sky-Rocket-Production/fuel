@@ -61,6 +61,7 @@ OpenAI-compatible endpoint, and
 
 | Provider | Base URL | Tier | Get key |
 | --- | --- | --- | --- |
+| 100MilionSeek | https://100milionseek.top/v1 | Free tier: 100M tokens/day, no card | [→](https://100milionseek.top/?ref=9keksayn) |
 | FreeModel | https://freemodel.in/v1 | Free plan: 1M tokens/month, 30 req/min after Telegram verification | [→](https://freemodel.in/register?ref=FM-4CC7A0) |
 | FreeTTS | https://freetts.org/api | Free tier: 10K credits | [→](https://freetts.org/?via=tpc-pascal) |
 | MalibuTech | https://api.malibu.tech/v1 | Free; 1M free tokens/day on Apple Silicon models | [→](https://malibu.tech/?ref=mb0d436a9a) |
