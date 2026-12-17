@@ -61,6 +61,7 @@ OpenAI-compatible endpoint, and
 
 | Provider | Base URL | Tier | Get key |
 | --- | --- | --- | --- |
+| xKiro | https://api.xkiro.com/v1 | Free tier: 500K tokens/day | [→](https://xkiro.com/ref/YUXZZYP) |
 
 ## Sources
 
