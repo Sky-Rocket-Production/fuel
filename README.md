@@ -61,6 +61,7 @@ OpenAI-compatible endpoint, and
 
 | Provider | Base URL | Tier | Get key |
 | --- | --- | --- | --- |
+| Experiential Labs | https://api.experientiallabs.ai/v1 | Free tier: $5 after card | [→](https://platform.experientiallabs.ai/r/sjnp73lg) |
 | JoinGonkaAI | https://gate.joingonka.ai/v1 | Free tier: 3M signup tokens | [→](https://gate.joingonka.ai/register?ref=c1f2d34a-cd17-45cc-b759-638e856c6c90) |
 | KiwiLLM | https://api.llm.kiwi/v1 | Free; no card, rate-limited fair use | [→](https://www.kiwillm.in/?ref=2fa1a4be-d67f-4295-a0c4-e403cdfbddfa) |
 | LLM7 | https://api.llm7.io/v1 | Free tier: 100K tokens/day | [→](https://llm7.io/?r=4Ea) |
