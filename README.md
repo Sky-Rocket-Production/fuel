@@ -1,0 +1,85 @@
+# fuel
+
+LLM APIs the project can call — the base URL, what the `Tier` column gives you, and
+the key. Tiers run from a trial long enough to test up to a paid plan.
+
+Profiles: **Documentation or content**; **Automation or CI**. Every rule this
+repository follows is the shared set in
+[`Sky-Rocket-Production/.github/docs`](https://github.com/Sky-Rocket-Production/.github/tree/main/docs);
+nothing here restates one.
+
+<p align="center">
+  <a href="https://github.com/Sky-Rocket-Production/fuel/actions/workflows/ci.yml"><img src="https://github.com/Sky-Rocket-Production/fuel/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+</p>
+
+A table starts empty and fills in as a provider is verified, so every row is one
+somebody actually called. A row that stops answering comes out.
+
+## Start in 30 seconds
+
+1. Pick a provider below and open its **Get key** link. Most need only an email.
+2. Set the two values it gives you:
+
+```bash
+export BASE_URL="https://api.groq.com/openai/v1"   # from the table
+export API_KEY="gsk_..."                           # from Get key
+```
+
+3. Check the key is alive:
+
+```bash
+curl -s "$BASE_URL/models" -H "Authorization: Bearer $API_KEY" | head -c 300
+```
+
+Any tool that takes `baseURL` + `apiKey` works — only the base URL and key change.
+The endpoint is OpenAI-compatible unless the row says otherwise.
+
+## Setup & services in use
+
+<!-- table:setup -->
+
+| Component | Role | Config / Path | Port |
+| --- | --- | --- | --- |
+
+## BYOK (Bring Your Own Key)
+
+<!-- table:byok -->
+
+| Provider | Base URL | Tier | Get key |
+| --- | --- | --- | --- |
+
+## Sources
+
+<!-- table:source -->
+
+| Source | Use for | Link |
+| --- | --- | --- |
+
+## Keeping the tables current
+
+Do not hand-edit a table when the form will do it. Run **Actions → add-row**, pick the
+table, fill the columns, and the workflow writes the row on a throwaway branch, opens a
+pull request, and squash-merges it. `scripts/table_row.py` makes the edit; the workflow
+only carries it onto `main`.
+
+Editing by hand is allowed and follows the same shape: one row, one pull request, the
+columns in the order the header declares them, and `—` for a value you do not have.
+
+## Validation
+
+```bash
+python3 -m unittest scripts/test_table_row.py
+```
+
+CI runs the same command on every push and every pull request.
+
+## Contributing
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) and the shared rules in
+[`Sky-Rocket-Production/.github/docs`](https://github.com/Sky-Rocket-Production/.github/tree/main/docs)
+before opening a pull request. Report vulnerabilities privately per
+[SECURITY.md](SECURITY.md).
+
+## License
+
+MIT — see [LICENSE](LICENSE). Held by Sky-Rocket-Production.
