@@ -61,6 +61,7 @@ OpenAI-compatible endpoint, and
 
 | Provider | Base URL | Tier | Get key |
 | --- | --- | --- | --- |
+| EdgeOne | https://ai-gateway.edgeone.link/v1 | Free; 500K signup tokens | [→](https://www.tencentcloud.com/act/pro/promo?referral_code=YP5R208B&lang=en) |
 | Experiential Labs | https://api.experientiallabs.ai/v1 | Free tier: $5 after card | [→](https://platform.experientiallabs.ai/r/sjnp73lg) |
 | JoinGonkaAI | https://gate.joingonka.ai/v1 | Free tier: 3M signup tokens | [→](https://gate.joingonka.ai/register?ref=c1f2d34a-cd17-45cc-b759-638e856c6c90) |
 | KiwiLLM | https://api.llm.kiwi/v1 | Free; no card, rate-limited fair use | [→](https://www.kiwillm.in/?ref=2fa1a4be-d67f-4295-a0c4-e403cdfbddfa) |
