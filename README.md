@@ -61,6 +61,7 @@ OpenAI-compatible endpoint, and
 
 | Provider | Base URL | Tier | Get key |
 | --- | --- | --- | --- |
+| AnyRouter | https://anyrouter.dev/api/v1 | Free tier: $5 unlocks free models | [→](https://anyrouter.dev/sign-up?ref=2VXPCND7) |
 | BansosGratis | https://bansos.gratis/v1 | Free, 500M tokens/week; 20 RPM | [→](https://t.me/bansosgratis_bot?start=ref_5559704154) |
 | CodexFosta | https://codex.fosta.app/v1 | Free daily spins; at least 4/day, reset daily | [→](https://t.me/mmo_api_codex_bot?start=ref5559704154) |
 | Alibaba Model Studio | https://dashscope-intl.aliyuncs.com/compatible-mode/v1 | Free, ~1M tokens/model for 90 days | [→](https://www.alibabacloud.com/campaign/benefits?referral_code=A92W2U) |
