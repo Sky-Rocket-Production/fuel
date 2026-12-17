@@ -61,6 +61,7 @@ OpenAI-compatible endpoint, and
 
 | Provider | Base URL | Tier | Get key |
 | --- | --- | --- | --- |
+| AIqou | https://aiqou.com/v1 | Free tier: Starter plan, capped at $15 per 5 hours and $105 per week | [→](https://aiqou.com/signup?ref=tpcpascal-e92c) |
 | Apify | https://api.apify.com/v2 | Free tier: $10 of usage per month | [→](https://apify.com?fpr=jkx02g) |
 | EdgeOne | https://ai-gateway.edgeone.link/v1 | Free; 500K signup tokens | [→](https://www.tencentcloud.com/act/pro/promo?referral_code=YP5R208B&lang=en) |
 | Experiential Labs | https://api.experientiallabs.ai/v1 | Free tier: $5 after card | [→](https://platform.experientiallabs.ai/r/sjnp73lg) |
