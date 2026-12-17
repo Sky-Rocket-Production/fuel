@@ -61,6 +61,7 @@ OpenAI-compatible endpoint, and
 
 | Provider | Base URL | Tier | Get key |
 | --- | --- | --- | --- |
+| MalibuTech | https://api.malibu.tech/v1 | Free; 1M free tokens/day on Apple Silicon models | [→](https://malibu.tech/?ref=mb0d436a9a) |
 | OrcaRouter | https://api.orcarouter.ai/v1 | Free tier: 0% markup tier | [→](https://www.orcarouter.ai/ref/ref_4b656ff61524cdafa12c) |
 | PacketAI | https://api.packet.ai/v1 | Free; Token Factory $0/token until Dec 16 2026, then $0.10/$0.30 per M | [→](https://dash.packet.ai/auth/signup?ref=astro-lion-7404) |
 | TokenHarborAI | https://tokenharbor.ai/v1 | Free tier: 60 RPM 1800/hour | [→](https://tokenharbor.ai/login?invite=TH-3ZGZ-FN3C) |
