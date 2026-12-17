@@ -61,6 +61,7 @@ OpenAI-compatible endpoint, and
 
 | Provider | Base URL | Tier | Get key |
 | --- | --- | --- | --- |
+| FreePiAI | https://inference.freepi.ai/v1 | Free tier: daily allowance, no card (+5,000/day for 30 days via invite) | [→](https://freepi.ai/?ref=9f8xz8ae) |
 | Zhipu AI | https://open.bigmodel.cn/api/paas/v4 | Free tier: 30M tokens/day | [→](https://z.ai/subscribe?ic=SEG5YXKPQ7) |
 | AnyRouter | https://anyrouter.dev/api/v1 | Free tier: $5 unlocks free models | [→](https://anyrouter.dev/sign-up?ref=2VXPCND7) |
 | BansosGratis | https://bansos.gratis/v1 | Free, 500M tokens/week; 20 RPM | [→](https://t.me/bansosgratis_bot?start=ref_5559704154) |
