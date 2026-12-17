@@ -61,6 +61,7 @@ OpenAI-compatible endpoint, and
 
 | Provider | Base URL | Tier | Get key |
 | --- | --- | --- | --- |
+| APINex | https://api.apinex.bond/v1 | Free tier: 25M tokens/day | [→](https://apinex.bond/?ref=GKSX2DP6) |
 | Kenari | https://kenari.id/v1 | Free models; daily and per-minute limits | [→](https://kenari.id/code/KNR-3JNWYE) |
 | 100MilionSeek | https://100milionseek.top/v1 | Free tier: 100M tokens/day, no card | [→](https://100milionseek.top/?ref=9keksayn) |
 | FreeModel | https://freemodel.in/v1 | Free plan: 1M tokens/month, 30 req/min after Telegram verification | [→](https://freemodel.in/register?ref=FM-4CC7A0) |
