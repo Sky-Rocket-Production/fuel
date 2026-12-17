@@ -9,6 +9,10 @@ follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+- `scripts/codespaces-usage.sh` gains `seed` for prior usage and `publish` for the
+  aggregate report that beacon renders.
+- `scripts/codespaces-usage.sh`, which tracks core-hours per session and writes an
+  aggregate JSON report for the beacon dashboard.
 - `scripts/codespaces-connect.sh`, which starts a Codespace, prepares the model,
   forwards its API port, and stops it on exit.
 - `.devcontainer/devcontainer.json`, which runs the setup on Codespace start and

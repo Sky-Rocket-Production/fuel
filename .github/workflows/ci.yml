@@ -38,3 +38,8 @@ jobs:
           bash -n scripts/codespaces-connect.sh
           bash scripts/test_codespaces_connect.sh
           python3 -m json.tool .devcontainer/devcontainer.json >/dev/null
+
+      - name: Check the Codespaces usage tracker
+        run: |
+          bash -n scripts/codespaces-usage.sh
+          bash scripts/test_codespaces_usage.sh

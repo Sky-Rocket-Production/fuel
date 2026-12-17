@@ -134,11 +134,70 @@ export MODEL=local-tuned
 ```
 
 Overrides: `CODESPACE=<name>`, `LOCAL_PORT=11435`, `KEEP_RUNNING=1` (leave the
-Codespace running after exit), `REPO=owner/repo`, `MAX_WAIT=300`.
+Codespace running after exit), `REPO=owner/repo`, `MAX_WAIT=300`, `CORES=8`,
+`USAGE=0` (disable core-hour tracking).
 
 The `.devcontainer/devcontainer.json` also starts the setup on every Codespace start
 and marks port `11434` private. An existing Codespace must be rebuilt once to pick up
 devcontainer changes; the connect helper works without a rebuild.
+
+## Tracking core-hours
+
+The connect helper records every session locally and prints the running total when it
+stops the Codespace:
+
+```text
+stopped: <codespace> after 1.2500h = 5.0000 core-hours
+used: 5.00 core-hours, remaining: 115.00 of 120
+```
+
+For sessions started outside the helper, record the boundaries yourself:
+
+```bash
+bash scripts/codespaces-usage.sh start [codespace] [cores]
+bash scripts/codespaces-usage.sh stop
+bash scripts/codespaces-usage.sh report
+```
+
+If usage already happened before tracking began, seed the month once with the
+core-hours GitHub reported; it is added to the local total:
+
+```bash
+bash scripts/codespaces-usage.sh seed 12.5
+```
+
+To publish the aggregate for beacon, write the report and commit it:
+
+```bash
+bash scripts/codespaces-usage.sh publish
+git add data/codespaces-usage.json
+git commit -m "chore(codespaces): publish core-hour usage"
+git push
+```
+
+State lives in `~/.local/state/codespaces-usage.jsonl`; only timestamps, core counts,
+core-hours and the Codespace name are stored. The committed report is
+`data/codespaces-usage.json`:
+
+```json
+{
+  "month": "2026-12",
+  "monthly_core_hours": 120,
+  "used_core_hours": 5.0,
+  "remaining_core_hours": 115.0,
+  "updated_at": "2026-12-17T03:00:00Z"
+}
+```
+
+`MONTHLY_CORE_HOURS` (default `120`), `STATE`, `OUT` and `CORES` are overridable. The
+figures are estimates from local activity; they differ from GitHub billing if a
+Codespace was started or stopped elsewhere, or was left running past the idle
+timeout. The authoritative number remains the Codespaces usage page under
+<https://github.com/settings/billing>.
+
+To let the beacon dashboard read the figures, commit the aggregate JSON with
+`codespaces-usage.sh publish`; beacon validates it and renders used/remaining
+core-hours. No billing token or personal billing data is needed for this path.
 
 ## Using the model
 

@@ -9,7 +9,11 @@ REMOTE_PORT="${REMOTE_PORT:-11434}"
 LOCAL_PORT="${LOCAL_PORT:-11434}"
 MAX_WAIT="${MAX_WAIT:-180}"
 STOP_ON_EXIT="${STOP_ON_EXIT:-1}"
+CORES="${CORES:-4}"
+USAGE="${USAGE:-1}"
 FORWARD_PID=""
+USAGE_OPEN=0
+SCRIPT_DIR=$(cd "$(dirname "$0")" && pwd)
 
 if ! command -v gh >/dev/null 2>&1; then
   echo "error: gh is required; install it and run: gh auth refresh -h github.com -s codespace" >&2
@@ -38,8 +42,14 @@ stop_codespace() {
   if [ "$STOP_ON_EXIT" = "1" ]; then
     gh codespace stop -c "$CODESPACE" >/dev/null 2>&1 \
       || echo "could not stop ${CODESPACE}; stop it at https://github.com/codespaces" >&2
+    if [ "$USAGE_OPEN" = "1" ]; then
+      bash "${SCRIPT_DIR}/codespaces-usage.sh" stop >/dev/null 2>&1 || true
+    fi
   else
     echo "leaving ${CODESPACE} running; stop it with: gh codespace stop -c ${CODESPACE}"
+    if [ "$USAGE_OPEN" = "1" ]; then
+      echo "usage session left open; close it with: bash scripts/codespaces-usage.sh stop"
+    fi
   fi
   exit "$status"
 }
@@ -61,6 +71,14 @@ done
 if [ "$(state_of)" != "Available" ]; then
   echo "error: ${CODESPACE} did not become Available within ${MAX_WAIT}s" >&2
   exit 1
+fi
+
+if [ "$USAGE" = "1" ]; then
+  if bash "${SCRIPT_DIR}/codespaces-usage.sh" start "$CODESPACE" "$CORES" >/dev/null; then
+    USAGE_OPEN=1
+  else
+    echo "warning: core-hour tracking was not started" >&2
+  fi
 fi
 
 echo "== Preparing Ollama and the model in ${CODESPACE} =="
