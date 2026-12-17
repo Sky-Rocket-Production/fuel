@@ -61,6 +61,7 @@ OpenAI-compatible endpoint, and
 
 | Provider | Base URL | Tier | Get key |
 | --- | --- | --- | --- |
+| Zhipu AI | https://open.bigmodel.cn/api/paas/v4 | Free tier: 30M tokens/day | [→](https://z.ai/subscribe?ic=SEG5YXKPQ7) |
 | AnyRouter | https://anyrouter.dev/api/v1 | Free tier: $5 unlocks free models | [→](https://anyrouter.dev/sign-up?ref=2VXPCND7) |
 | BansosGratis | https://bansos.gratis/v1 | Free, 500M tokens/week; 20 RPM | [→](https://t.me/bansosgratis_bot?start=ref_5559704154) |
 | CodexFosta | https://codex.fosta.app/v1 | Free daily spins; at least 4/day, reset daily | [→](https://t.me/mmo_api_codex_bot?start=ref5559704154) |
